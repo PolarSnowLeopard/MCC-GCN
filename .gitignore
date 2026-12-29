@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+dist/
+build/
+
+# Local datasets and generated outputs (root-level only)
+/data/
+/outputs/
+prediction_results.csv
+*.bak
+.DS_Store
